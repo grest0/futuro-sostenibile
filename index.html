@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Futuro Sostenibile</title>
+
+<style>
+:root{
+  --bg:#050b08;
+  --card:#0c1a14;
+  --green:#00ff88;
+  --text:#eafff3;
+  --muted:#9bb3a7;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: system-ui, -apple-system, Arial;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.65;
+}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:40px 20px;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(0,255,136,0.12), transparent 40%),
+    radial-gradient(circle at 80% 80%, rgba(0,255,136,0.08), transparent 45%);
+}
+
+.hero h1{
+  font-size:3.5rem;
+  font-weight:800;
+  letter-spacing:-1px;
+  color:var(--green);
+}
+
+.hero p{
+  max-width:780px;
+  margin-top:20px;
+  color:var(--muted);
+  font-size:1.1rem;
+}
+
+button{
+  margin-top:18px;
+  padding:13px 22px;
+  background:var(--green);
+  border:none;
+  border-radius:10px;
+  font-weight:700;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+button:hover{
+  transform:scale(1.04);
+  opacity:0.95;
+}
+
+/* SECTIONS */
+section{
+  padding:90px 20px;
+  max-width:1000px;
+  margin:auto;
+}
+
+h2{
+  font-size:2rem;
+  margin-bottom:20px;
+  letter-spacing:-0.5px;
+}
+
+/* CARD */
+.card{
+  background:var(--card);
+  padding:28px;
+  border-radius:16px;
+  margin-top:20px;
+  border:1px solid rgba(255,255,255,0.06);
+  box-shadow:0 10px 30px rgba(0,0,0,0.25);
+}
+
+/* STATS */
+.stats{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  flex-wrap:wrap;
+  margin-top:30px;
+}
+
+.stat{
+  text-align:center;
+}
+
+.stat h3{
+  color:var(--green);
+  font-size:2.2rem;
+}
+
+/* MODAL */
+.modal{
+  display:none;
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.75);
+  justify-content:center;
+  align-items:center;
+  backdrop-filter: blur(6px);
+}
+
+.modal-content{
+  background:#0c1a14;
+  padding:30px;
+  border-radius:16px;
+  text-align:center;
+  width:320px;
+  border:1px solid rgba(255,255,255,0.08);
+}
+
+.modal-content button{
+  margin:6px;
+  padding:10px 14px;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:50px;
+  color:var(--muted);
+  font-size:0.9rem;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Futuro Sostenibile 🌍</h1>
+
+  <p>
+    Futuro Sostenibile è una piattaforma nata per trasformare le azioni di oggi in un impatto concreto sul domani.
+    Il nostro obiettivo è rendere il contributo delle persone più diretto, trasparente e misurabile, supportando progetti ambientali reali in tutto il mondo.
+  </p>
+
+  <button onclick="openModal()">Dona ora</button>
+</div>
+
+<!-- CHI SIAMO -->
+<section>
+  <h2>Chi siamo</h2>
+  <div class="card">
+    Siamo un gruppo di studenti e sviluppatori uniti da una visione comune:
+    utilizzare la tecnologia per affrontare le sfide ambientali in modo concreto.
+
+    Futuro Sostenibile nasce come iniziativa indipendente con l’obiettivo di collegare persone, idee e progetti ambientali reali.
+
+    Non siamo un’organizzazione tradizionale, ma un progetto in crescita basato su trasparenza, collaborazione e impatto misurabile.
+
+    Crediamo che ogni persona possa contribuire al cambiamento, se ha gli strumenti giusti per farlo.
+  </div>
+</section>
+
+<!-- COSA FACCIAMO -->
+<section>
+  <h2>Cosa facciamo</h2>
+  <div class="card">
+    Futuro Sostenibile supporta e promuove iniziative ambientali in tre aree principali:
+
+    <br><br>
